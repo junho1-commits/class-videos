@@ -1,0 +1,29 @@
+[
+  {
+    "slug": "hangul-upper",
+    "title": "한글날 이야기 (고학년용)",
+    "desc": "세종대왕이 한글을 만든 까닭과 만든 원리, 훈민정음 해례본, 한글날의 역사를 차례로 살펴봐요.",
+    "audience": "고학년용",
+    "added": "2026-10-02",
+    "url": "https://junho1-commits.github.io/class-videos/v/hangul-upper.html",
+    "duration": "4:06"
+  },
+  {
+    "slug": "hangul-lower",
+    "title": "한글날 이야기 (저학년용)",
+    "desc": "글자가 없던 옛날, 세종대왕과 훈민정음, 쉬운 한글의 원리를 짧고 쉬운 말로 알아봐요.",
+    "audience": "저학년용",
+    "added": "2026-10-02",
+    "url": "https://junho1-commits.github.io/class-videos/v/hangul-lower.html",
+    "duration": "2:41"
+  },
+  {
+    "slug": "gaecheon-upper",
+    "title": "개천절 이야기 (고학년용)",
+    "desc": "개천절의 뜻, 삼국유사의 단군 이야기, 홍익인간, 10월 3일이 개천절이 된 까닭을 알아봐요.",
+    "audience": "고학년용",
+    "added": "2026-10-02",
+    "url": "https://junho1-commits.github.io/class-videos/v/gaecheon-upper.html",
+    "duration": "3:38"
+  }
+]
